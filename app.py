@@ -397,7 +397,7 @@ def procesar_mensaje(texto: str, telefono: str = "", nombre_o_alias: str = "") -
     return formato_personal_semana(semana, persona, turnos_map)
 
 
-CHAT_HTML = """
+CHAT_HTML = r"""
 <!DOCTYPE html>
 <html lang="es">
 <head>
