@@ -715,7 +715,7 @@ CHAT_HTML = r"""
       <div class="header-left">
         <div class="avatar">CH</div>
         <div class="title-box">
-          <h1>CHEERS <span class="accent">TURNS</span></h1>
+          <h1>LISTADO <span class="accent">TURNOS</span></h1>
           <span class="tagline">menos pose, más vino</span>
         </div>
       </div>
@@ -723,7 +723,7 @@ CHAT_HTML = r"""
     </div>
 
     <div class="auth-bar">
-      <input id="nameInput" type="text" placeholder="Nombre o alias (ej. Margarita)" />
+      <input id="nameInput" type="text" placeholder="Nombre o alias (ej. Juan)" />
       <input id="phoneInput" type="tel" placeholder="Teléfono (ej. 57300...)" />
     </div>
 
@@ -860,7 +860,7 @@ CHAT_HTML = r"""
       sendMessage(text);
     }
 
-    addBubble("🍷 *Cheers!* Ingresa tu *nombre* (o alias) y *teléfono* arriba para ver tu turno o marcar *📷 Registrar ingreso*.", "bot");
+    addBubble("🍷 *Hola!* Ingresa tu *nombre* (o alias) y *teléfono* arriba para ver tu turno o marcar *📷 Registrar ingreso*.", "bot");
   </script>
 </body>
 </html>
